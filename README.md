@@ -1,6 +1,6 @@
 # Avalanche
 The submissions:  
-[Write-up](./writeup.md) [Demo video](https://youtu.be/JcVcEOi7bjk)
+[Write-up](./writeup.md) · [Demo video](https://youtu.be/JcVcEOi7bjk) · [GPU notebook (Colab)](https://colab.research.google.com/drive/1SZA77VDAxazVv0i5zD1NOCQff2yKXyNc?usp=sharing) · [Training curves](./results/) · [PyTorch comparison](./pytorch_comparison/) · [Tests](./tests/)
 
 A small deep learning library written from scratch with NumPy. It has an autograd
 engine, linear and convolution layers, and SGD/Adam, and it's used here to train
