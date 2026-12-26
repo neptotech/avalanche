@@ -1,6 +1,6 @@
 # Avalanche
 The submissions:  
-[Write-up](./writeup.md) [Demo video]()
+[Write-up](./writeup.md) [Demo video](https://youtu.be/JcVcEOi7bjk)
 
 A small deep learning library written from scratch with NumPy. It has an autograd
 engine, linear and convolution layers, and SGD/Adam, and it's used here to train
